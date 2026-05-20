@@ -1,0 +1,36 @@
+﻿Build started 20.05.2026 12:21:58.
+     1>Project "C:\Users\engfile\Eco.Main\Eco.Education-main\Eco.Practice\Eco.Lab1\AssemblyFiles\Windows\VisualStudio_10\Eco.Lab1.vcxproj" on node 2 (build target(s)).
+     1>InitializeBuildStatus:
+         Creating "Eco.BinarySearch56\DynamicDebug\Eco.BinarySearch56.unsuccessfulbuild" because "AlwaysCreate" was specified.
+       ClCompile:
+         c:\Program Files (x86)\Microsoft Visual Studio 10.0\VC\bin\CL.exe /c /I..\..\..\HeaderFiles /I..\..\..\SharedFiles /I"C:\Users\engfile\ecoSec\Eco.Security-main\eco\Eco.Framework_20250429\Eco.Core1\SharedFiles" /I"C:\Users\engfile\ecoSec\Eco.Security-main\eco\Eco.Framework_20250429\Eco.InterfaceBus1\SharedFiles" /I"C:\Users\engfile\ecoSec\Eco.Security-main\eco\Eco.Framework_20250429\Eco.System1\SharedFiles" /I"C:\Users\engfile\ecoSec\Eco.Security-main\eco\Eco.Framework_20250429\Eco.MemoryManager1\SharedFiles" /I"C:\Users\engfile\ecoSec\Eco.Security-main\eco\Eco.Framework_20250429\Eco.FileSystemManagement1\SharedFiles" /I"C:\Users\engfile\ecoSec\Eco.Security-main\eco\Eco.Framework_20250429\Eco.List1\SharedFiles" /ZI /nologo /W3 /WX- /Od /Oy- /D WIN32 /D _DEBUG /D _WINDOWS /D ECO_WINDOWS /D ECO_X86_32 /D ECO_WIN32 /D ECO_X86_32 /D UGUID_UTILITY /D ECO_DLL /D _WINDLL /D _UNICODE /D UNICODE /Gm /EHsc /RTC1 /MTd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Fo"Eco.BinarySearch56\DynamicDebug\\" /Fd"Eco.BinarySearch56\DynamicDebug\vc100.pdb" /Gz /TC /analyze- /errorReport:prompt ..\..\..\SourceFiles\CEcoBinarySearch56.c ..\..\..\SourceFiles\CEcoBinarySearch56Factory.c CEcoCalculatorA.c CEcoCalculatorB.c CEcoCalculatorC.c CEcoCalculatorD.c CEcoCalculatorE.c
+         CEcoCalculatorE.c
+         CEcoCalculatorD.c
+         CEcoCalculatorC.c
+         CEcoCalculatorB.c
+         CEcoCalculatorA.c
+         CEcoBinarySearch56Factory.c
+         CEcoBinarySearch56.c
+         Generating Code...
+     1>C:\Program Files (x86)\MSBuild\Microsoft.Cpp\v4.0\Microsoft.CppBuild.targets(990,5): warning MSB8012: TargetPath(C:\Users\engfile\Eco.Main\Eco.Education-main\Eco.Practice\Eco.Lab1\AssemblyFiles\Windows\VisualStudio_10\Eco.BinarySearch56\DynamicDebug\1F5DF16EE1BF43B999A434ED38FE8F3A.dll) does not match the Linker's OutputFile property value (C:\Users\engfile\Eco.Main\Eco.Education-main\Eco.Practice\Eco.Lab1\BuildFiles\Windows\x86\DynamicDebug\1F5DF16EE1BF43B999A434ED38FE8F3A.dll). This may cause your project to build incorrectly. To correct this, please make sure that $(OutDir), $(TargetName) and $(TargetExt) property values match the value specified in %(Link.OutputFile).
+       Link:
+         c:\Program Files (x86)\Microsoft Visual Studio 10.0\VC\bin\link.exe /ERRORREPORT:PROMPT /OUT:"..\..\..\BuildFiles\Windows\x86\DynamicDebug\1F5DF16EE1BF43B999A434ED38FE8F3A.dll" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /ManifestFile:"Eco.BinarySearch56\DynamicDebug\1F5DF16EE1BF43B999A434ED38FE8F3A.dll.intermediate.manifest" /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /DEBUG /PDB:"C:\Users\engfile\Eco.Main\Eco.Education-main\Eco.Practice\Eco.Lab1\AssemblyFiles\Windows\VisualStudio_10\Eco.BinarySearch56\DynamicDebug\1F5DF16EE1BF43B999A434ED38FE8F3A.pdb" /SUBSYSTEM:WINDOWS /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:\Users\engfile\Eco.Main\Eco.Education-main\Eco.Practice\Eco.Lab1\AssemblyFiles\Windows\VisualStudio_10\Eco.BinarySearch56\DynamicDebug\1F5DF16EE1BF43B999A434ED38FE8F3A.lib" /MACHINE:X86 /DLL Eco.BinarySearch56\DynamicDebug\CEcoBinarySearch56.obj
+         Eco.BinarySearch56\DynamicDebug\CEcoBinarySearch56Factory.obj
+         Eco.BinarySearch56\DynamicDebug\CEcoCalculatorA.obj
+         Eco.BinarySearch56\DynamicDebug\CEcoCalculatorB.obj
+         Eco.BinarySearch56\DynamicDebug\CEcoCalculatorC.obj
+         Eco.BinarySearch56\DynamicDebug\CEcoCalculatorD.obj
+         Eco.BinarySearch56\DynamicDebug\CEcoCalculatorE.obj
+            Creating library C:\Users\engfile\Eco.Main\Eco.Education-main\Eco.Practice\Eco.Lab1\AssemblyFiles\Windows\VisualStudio_10\Eco.BinarySearch56\DynamicDebug\1F5DF16EE1BF43B999A434ED38FE8F3A.lib and object C:\Users\engfile\Eco.Main\Eco.Education-main\Eco.Practice\Eco.Lab1\AssemblyFiles\Windows\VisualStudio_10\Eco.BinarySearch56\DynamicDebug\1F5DF16EE1BF43B999A434ED38FE8F3A.exp
+     1>CEcoBinarySearch56Factory.obj : warning LNK4217: locally defined symbol _createCEcoBinarySearch56@12 imported in function _CreateComponent@20
+         Eco.Lab1.vcxproj -> C:\Users\engfile\Eco.Main\Eco.Education-main\Eco.Practice\Eco.Lab1\AssemblyFiles\Windows\VisualStudio_10\Eco.BinarySearch56\DynamicDebug\1F5DF16EE1BF43B999A434ED38FE8F3A.dll
+       Manifest:
+         C:\Program Files (x86)\Microsoft SDKs\Windows\v7.0A\bin\mt.exe /nologo /verbose /outputresource:"..\..\..\BuildFiles\Windows\x86\DynamicDebug\1F5DF16EE1BF43B999A434ED38FE8F3A.dll;#2" /manifest Eco.BinarySearch56\DynamicDebug\1F5DF16EE1BF43B999A434ED38FE8F3A.dll.intermediate.manifest
+       FinalizeBuildStatus:
+         Deleting file "Eco.BinarySearch56\DynamicDebug\Eco.BinarySearch56.unsuccessfulbuild".
+         Touching "Eco.BinarySearch56\DynamicDebug\Eco.BinarySearch56.lastbuildstate".
+     1>Done Building Project "C:\Users\engfile\Eco.Main\Eco.Education-main\Eco.Practice\Eco.Lab1\AssemblyFiles\Windows\VisualStudio_10\Eco.Lab1.vcxproj" (build target(s)).
+
+Build succeeded.
+
+Time Elapsed 00:00:05.03
